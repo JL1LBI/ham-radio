@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QSO One Beacon Dashboard — Beaconルームを同時受信して見守るWindowsツール | JL1LBi</title>
+<meta name="description" content="QSO OneのBeaconルーム（Japan / Japan-X / JP-Izumo_Room / JP-Kochi）を最大6つ同時受信し、在籍局・発話中局・LAST HEARDをレトロTUI風ダッシュボードで見守るWindows用ツール。受信専用、インストール不要。作者JL1LBi。">
+<meta property="og:title" content="QSO One Beacon Dashboard">
+<meta property="og:description" content="Beaconルームを6ペインで同時受信して見守る、Windows用の小さな道具。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="screenshot.png">
+<style>
+body{background:#070B0E;color:#D0DCE5;font-family:"MS Gothic",monospace;margin:0;padding:24px;line-height:1.8}
+main{max-width:960px;margin:0 auto}
+h1{color:#39C5CF;font-size:1.6em}
+h2{color:#39D353;border-bottom:1px solid #222E3A;padding-bottom:4px}
+a{color:#39C5CF}
+.btn{display:inline-block;background:#144225;color:#39D353;border:1px solid #1D6B3C;padding:10px 22px;text-decoration:none;font-weight:bold;margin:8px 8px 8px 0}
+.btn.sub{background:#16202A;color:#D0DCE5;border-color:#222E3A}
+img.shot{width:100%;border:1px solid #222E3A}
+footer{color:#5A6B7A;margin-top:40px;font-size:.9em}
+li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>QSO One Beacon Dashboard</h1>
+<p>QSO OneのBeaconルームを同時受信して見守る、Windows用の小さなツールです。Japan、Japan-X、JP-Izumo_Room、JP-Kochiなど、最大6つのルームを6ペインで同時受信し、音声をミキシングして再生します。</p>
+<p>
+<a class="btn" href="https://github.com/JL1LBI/ham-radio/releases/download/v1.0.0/QSO.One.Beacon.Dashboard.exe">EXEをダウンロード（v1.0.0）</a>
+<a class="btn sub" href="https://github.com/JL1LBI/ham-radio/releases">Releasesページ</a>
+<a class="btn sub" href="https://github.com/JL1LBI/ham-radio/tree/main/QSO%20One%20Beacon%20Dashboard">ソースコード</a>
+</p>
+<img class="shot" src="screenshot.png" alt="QSO One Beacon Dashboardの画面。6ペインにJapan、Japan-X、JP-Izumo_Room、JP-Kochiの在籍局が表示され、下段にLAST HEARD履歴が流れている">
+<h2>できること</h2>
+<ul>
+<li>各ルームの在籍局・リスナー数・発話中局をリアルタイム表示</li>
+<li>モニターしたいコールサインを登録すると、入室時に通知（-WEB等のサフィックス付きも自動で一致）</li>
+<li>LAST HEARD（直近の発話履歴）タイムライン</li>
+<li>各ペインの「Go Web」リンクから、すぐにWeb版を開いてQSY・交信可能</li>
+<li>電波状況を模した通信品質バー表示</li>
+<li>ルームごとのミュート／一括ミュート、システムトレイ常駐、常に前面表示</li>
+<li>日本語／英語／フランス語の3言語切替</li>
+</ul>
+<h2>使い方</h2>
+<ol>
+<li>EXEをダウンロードして起動するだけです（インストール不要）。</li>
+<li>ペインのルーム名をクリックすると、受信するルームを変更できます。</li>
+<li>在籍局のコールサインをクリックすると、モニター登録／解除できます。</li>
+</ol>
+<p>受信専用（listen-only）で接続するため、送信はできません。交信にはQSO One本体をご利用ください。「今どのルームが賑わっているか」「あの局が来ていないかな」を、QSO One本体を開かずに眺めるための道具です。</p>
+<footer>
+<p>JL1LBi — <a href="https://www.qrz.com/db/JL1LBI">QRZ.com</a> / <a href="https://note.com/jl1lbi">note</a> / <a href="https://jl1lbi.github.io/Japan-X/">Japan-X案内ページ</a></p>
+</footer>
+</main>
+</body>
+</html>
