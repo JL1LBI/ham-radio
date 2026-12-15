@@ -20,6 +20,9 @@ This repository hosts small, homebrew programs I wrote for my own amateur radio 
 - **[Serial Pin watcher](Serial%20Pin%20watcher)** — シリアルポートの信号ピンの状態を監視するツール
   *A small tool that watches the state of serial port signal pins.*
 
+- **[QSO One Beacon Dashboard](QSO%20One%20Beacon%20Dashboard)** — QSO OneのBeaconルームを最大6つ同時受信し、在籍局・発話中局を一覧表示するWindows用ツール。モニターしたい局の入室通知付き。英語完全対応（右上JA→EN切替）。[ホームページ](https://jl1lbi.github.io/ham-radio/dashboard/)
+  *A Windows tool to listen to up to 6 QSO One Beacon rooms at once (listen-only), see who is talking and who is in each room, and get notified when stations you monitor join. Fully supports English: click "JA" in the top right and switch it to "EN". [Homepage](https://jl1lbi.github.io/ham-radio/dashboard/)*
+
 ## ライセンス / License
 
 MIT License — see [LICENSE](LICENSE).

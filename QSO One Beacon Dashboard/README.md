@@ -34,3 +34,40 @@ BeaconのWeb APIからlisten-onlyトークンを取得し、LiveKitで各ルー�
 ## 作者
 
 JL1LBi — https://www.qrz.com/db/JL1LBI
+
+---
+
+## English
+
+QSO One Beacon Dashboard is a small Windows tool for listening to QSO One Beacon rooms in a retro TUI-style 6-pane dashboard.
+
+### Download
+
+Download the executable (EXE) from [Releases](../../releases). No installation needed — just launch it.
+
+### Features
+
+- Listen to up to 6 Beacon rooms at the same time (listen-only), with the audio mixed together (Japan / Japan-X / JP-Izumo_Room / JP-Kochi by default)
+- See at a glance who is talking and who is in each room, with listener counts, in real time
+- Watch list: register the callsigns of stations you want to monitor and get a notification when they join a room (suffixes such as `-WEB` are matched automatically)
+- LAST HEARD timeline of recent transmissions
+- Connection quality bars, per-room mute / mute all
+- System tray resident, always-on-top, font size switching
+- Fully supports English (Japanese / English / French): after launching, click "JA" in the top right and switch it to "EN"
+
+### How to use
+
+1. Download the EXE from Releases and launch it. To use it in English, click "JA" in the top right and switch it to "EN".
+2. Click a pane's room name to change which room it receives.
+3. Click a callsign in a room to add or remove it from your watch list.
+4. Use the `[Go Web]` button to open that room's Beacon web page.
+
+It connects listen-only, so you cannot transmit with it. Please use the QSO One app itself for QSOs.
+
+### How it works
+
+It obtains a listen-only token from the Beacon Web API and connects to each room receive-only via LiveKit. Settings are saved in `%APPDATA%\qso1-beacon-dashboard\config.json`.
+
+### Author
+
+JL1LBi — https://www.qrz.com/db/JL1LBI
